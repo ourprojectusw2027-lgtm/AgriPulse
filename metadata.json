@@ -1,0 +1,6 @@
+{
+  "name": "AgriPulse",
+  "description": "Localized dual-language protection, trade, and AI diagnostic tool for farmers in Yala, Thailand.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
