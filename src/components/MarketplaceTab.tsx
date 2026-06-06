@@ -374,7 +374,6 @@ export default function MarketplaceTab({
                   value={newTitle}
                   onChange={(e) => setNewTitle(e.target.value)}
                   placeholder="e.g. Raw Smoked Para Rubber (เกรดพิเศษ A5)"
-                  required
                   className="w-full bg-slate-50 border border-slate-200 rounded-xl px-3.5 py-2 text-xs focus:outline-none focus:ring-2 focus:ring-emerald-500 font-bold"
                 />
               </div>
